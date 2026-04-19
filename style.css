@@ -1,0 +1,509 @@
+/* =========================
+   Reset
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  direction: rtl;
+}
+
+
+body {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  font-weight: 400;
+  background: #f9fafb;
+  color: #222;
+  line-height: 1.8;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: 300ms;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =========================
+   Global
+========================= */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.section {
+  padding: 80px 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.primary-btn {
+  background: #293343;
+  color: #fff;
+  margin: auto 10px;
+}
+
+.primary-btn:hover {
+  background: #293343;
+}
+
+.secondary-btn {
+  background: transparent;
+  color: #293343;
+  border: 1px solid #293343;
+}
+
+.secondary-btn:hover {
+  background: #293343;
+  color: #fff;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.section-heading h2 {
+  font-size: 32px;
+  color: #293343;
+}
+
+/* =========================
+   Navbar
+========================= */
+.navbar {
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.nav-content img{
+
+margin: 10px 0px;
+
+}
+
+.logo img {
+  height: 50px;
+  object-fit: contain;
+}
+
+.nav-links {
+  display: flex;
+  gap: 10px;
+  font-weight: 600;
+  color: #293343;
+  flex-wrap: wrap;
+    justify-content: space-between;
+    transition: 300ms;
+    background-color: #eeeeee;
+    padding: 10px 10px;
+    border-radius: 15px;
+}
+
+
+
+.nav-links a{
+    
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+
+.nav-links a:hover {
+    background-color: #293343;
+    border-radius: 10px;
+    padding: 10px;
+  color: #ffffff;
+  transition: 300ms;
+}
+
+/* =========================
+   Hero Section
+========================= */
+
+
+.text-box h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: #293343;
+}
+
+.text-box h2 {
+  font-size: 34px;
+  margin-bottom: 20px;
+  color: #293343;
+}
+
+.text-box p {
+  font-size: 17px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.image-box img {
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  width: auto%;
+  height: 900px;
+}
+
+/* =========================
+   Split Section
+========================= */
+.split-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-content {
+margin: 0px;
+width: 100%;
+max-width: 100%;
+padding: 200Px;
+background-position: center;
+background-size: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+
+  background-image: url(images/freepik_analyze-the-room-first-then-complete-and-style-it-like-a-professional-luxury-interior-designer.-your-task-is-to-finish-any-incomplete-bedroom-realistically-and-elegantly.-if-any-part-of-t_0001.png);
+  background-size: 100% auto;
+  
+
+}
+
+.hero-content .text-box {
+
+color: #fff;
+
+}
+
+.hero-content .btn-group {
+  text-align: right;
+  justify-content: right;
+}
+
+.hero-content .text-box {
+  text-align: right;
+  
+}
+
+
+.btn-group {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* =========================
+   Services Section
+========================= */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  align-items: stretch;
+}
+
+.service-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+  transition: 0.3s ease;
+
+  /* أهم شيء */
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+}
+
+.service-number {
+  display: inline-block;
+  font-size: 28px;
+  font-weight: bold;
+  color: #293343;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #293343;
+}
+
+.service-card p {
+  color: #555;
+  margin-bottom: 20px;
+
+  /* هذا هو السر لمحاذاة الأزرار */
+  flex-grow: 1;
+}
+
+.service-card .btn {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+/* =========================
+   Gallery Section
+========================= */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.gallery-card {
+  background: #fff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  transition: 0.3s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-5px);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 50px;
+  object-fit: cover;
+}
+
+.gallery-card p {
+  padding: 18px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #293343;
+}
+
+/* =========================
+   CTA Section
+========================= */
+.cta-section {
+  background: #293343;
+  color: #fff;
+  text-align: center;
+  border-radius: 30px 30px 0 0;
+}
+
+.cta-content h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.cta-content p {
+  max-width: 700px;
+  margin: 0 auto 25px;
+  font-size: 17px;
+  color: #e5e7eb;
+}
+
+.cta-section .primary-btn {
+  background: #fff;
+  color: #293343;
+}
+
+.cta-section .primary-btn:hover {
+  background: #e5e7eb;
+}
+
+/* =========================
+   Footer
+========================= */
+.footer {
+  background: #eeeeee;
+  color: #293343;
+  padding-top: 60px;
+  font-weight: 500
+}
+
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.footer-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding-bottom: 25px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 15px;
+  color: #293343;
+}
+
+.footer-links a:hover {
+  color: #a59782;
+}
+
+.social-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.social-box p {
+  font-weight: bold;
+}
+
+.social-links {
+  display: flex;
+  gap: 10px;
+}
+
+.social-links img {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+}
+.footer-nav{
+
+display: flex;
+align-items: center;
+
+
+}
+
+.footer-nav img{
+
+margin: 10px 25px;
+
+}
+
+.footer-text-box {
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 18px;
+  color: #293343;
+  text-align: center;
+  
+}
+
+.footer-btn-box {
+  text-align: center;
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  padding: 20px 0;
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 992px) {
+  .hero-content,
+  .split-content {
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+  .nav-content {
+    flex-wrap: wrap;
+    
+  }
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .services-grid,
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+  .text-box h2,
+  .cta-content h2,
+  .section-heading h2 {
+    font-size: 28px;
+  }
+
+  .footer-main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .social-box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  @media (max-width: 650px) {
+
+    .container nav{
+
+        display: none;
+
+
+
+    }
+    
+  }
+.logo{
+
+width: auto;
+height: 75px;
+
+}
